@@ -1,0 +1,31 @@
+# Window manager & display manager
+qtile
+ly
+
+# Launcher, notifications, compositor, terminal
+rofi
+dunst
+libnotify
+picom
+alacritty
+
+# Screenshots, wallpaper, locking, tray, audio/brightness, gestures
+flameshot
+feh
+xautolock
+slock
+network-manager-applet
+pamixer
+brightnessctl
+pavucontrol
+libinput-gestures
+xdotool
+htop
+
+# Theme & font
+relic-gruvbox-gtk-theme
+gruvbox-plus-icon-theme
+ttf-mononoki-nerd
+
+# Stow (for deploying this repo)
+stow

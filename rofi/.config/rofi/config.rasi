@@ -1,0 +1,174 @@
+configuration {
+    modi:                       "drun,run,window";
+    font:                       "Mononoki Nerd Font 13";
+    show-icons:                 true;
+    icon-theme:                 "Gruvbox-Plus-Dark";
+    display-drun:               "  Apps";
+    display-run:                "  Run";
+    display-window:             "  Windows";
+    drun-display-format:        "{name}";
+    terminal:                   "alacritty";
+}
+
+@theme "/dev/null"
+
+* {
+    bg0:                        #1d2021;
+    bg1:                        #282828;
+    bg2:                        #3c3836;
+    bg3:                        #504945;
+    fg0:                        #ebdbb2;
+    fg1:                        #d5c4a1;
+    gray:                       #928374;
+    orange:                     #fe8019;
+    red:                        #fb4934;
+    green:                      #b8bb26;
+    yellow:                     #fabd2f;
+    blue:                       #83a598;
+    purple:                     #d3869b;
+    aqua:                       #8ec07c;
+
+    background-color:           transparent;
+    text-color:                 @fg0;
+    margin:                     0;
+    padding:                    0;
+}
+
+window {
+    transparency:               "real";
+    location:                   center;
+    anchor:                     center;
+    width:                      640px;
+    x-offset:                   0px;
+    y-offset:                   0px;
+    enabled:                    true;
+    margin:                     0px;
+    padding:                    20px;
+    border:                     2px solid;
+    border-color:               @orange;
+    border-radius:              14px;
+    background-color:           @bg0;
+    cursor:                     "default";
+}
+
+mainbox {
+    enabled:                    true;
+    spacing:                    16px;
+    margin:                     0px;
+    padding:                    0px;
+    background-color:           transparent;
+    children:                   [ "inputbar", "listview" ];
+}
+
+inputbar {
+    enabled:                    true;
+    spacing:                    12px;
+    margin:                     0px;
+    padding:                    10px 14px;
+    border-radius:              10px;
+    background-color:           @bg1;
+    text-color:                 @fg0;
+    children:                   [ "prompt", "entry" ];
+}
+
+prompt {
+    enabled:                    true;
+    background-color:           transparent;
+    text-color:                 @orange;
+    font:                       "Mononoki Nerd Font Bold 13";
+}
+
+entry {
+    enabled:                    true;
+    background-color:           transparent;
+    text-color:                 @fg0;
+    cursor:                     text;
+    placeholder:                "Search applications...";
+    placeholder-color:          @gray;
+}
+
+listview {
+    enabled:                    true;
+    columns:                    1;
+    lines:                      7;
+    cycle:                      true;
+    dynamic:                    true;
+    scrollbar:                  false;
+    layout:                     vertical;
+    reverse:                    false;
+    fixed-height:               true;
+    fixed-columns:              true;
+    spacing:                    6px;
+    margin:                     0px;
+    padding:                    0px;
+    background-color:           transparent;
+    cursor:                     "default";
+}
+
+element {
+    enabled:                    true;
+    spacing:                    12px;
+    margin:                     0px;
+    padding:                    8px 12px;
+    border-radius:              8px;
+    background-color:           transparent;
+    text-color:                 @fg1;
+    cursor:                     pointer;
+}
+
+element normal.normal {
+    background-color:           transparent;
+    text-color:                 @fg1;
+}
+
+element alternate.normal {
+    background-color:           transparent;
+    text-color:                 @fg1;
+}
+
+element selected.normal {
+    background-color:           @bg2;
+    text-color:                 @orange;
+    border:                     0px 0px 0px 4px solid;
+    border-color:               @orange;
+}
+
+element-icon {
+    background-color:           transparent;
+    text-color:                 inherit;
+    size:                       28px;
+    cursor:                     inherit;
+}
+
+element-text {
+    background-color:           transparent;
+    text-color:                 inherit;
+    highlight:                  inherit;
+    cursor:                     inherit;
+    vertical-align:             0.5;
+    horizontal-align:           0.0;
+}
+
+message {
+    enabled:                    true;
+    margin:                     0px;
+    padding:                    10px;
+    border-radius:              8px;
+    background-color:           @bg1;
+    text-color:                 @fg0;
+}
+
+textbox {
+    background-color:           transparent;
+    text-color:                 @fg0;
+    vertical-align:             0.5;
+    horizontal-align:           0.0;
+    highlight:                  none;
+}
+
+error-message {
+    padding:                    15px;
+    border-radius:              10px;
+    background-color:           @bg0;
+    text-color:                 @red;
+}
